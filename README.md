@@ -1,7 +1,8 @@
 # omarchy-setup
 
-Keegan's [Omarchy](https://omarchy.org) preferences in one call. Run it on a
-fresh Omarchy machine (or re-run any time — every step is idempotent).
+Run `setup.sh` to apply my [Omarchy](https://omarchy.org) settings on a fresh installation. You can run it again later.
+
+The setup script still installs [Flowstate](https://github.com/keegan-sucks/omarchy-flowstate). That project is archived.
 
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/keegan-sucks/omarchy-setup/main/setup.sh)
